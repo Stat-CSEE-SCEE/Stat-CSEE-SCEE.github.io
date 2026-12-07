@@ -11,3 +11,7 @@ Chair: Marie Auger-Méthé, The University of British Columbia
 Secretary: Simon Bonner, Western University
 
 Treasurer: Guillaume Blanchet, Université de Sherbrooke
+
+# Regulations
+
+Regulations for the section can be found [here](documents/Regulations_CSEE_Statistics_20260827.pdf).

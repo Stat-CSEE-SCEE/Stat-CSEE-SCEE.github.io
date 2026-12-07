@@ -11,3 +11,7 @@ Présidente: Marie Auger-Méthé, The University of British Columbia
 Secrétaire: Simon Bonner, Western University
 
 Trésorier: Guillaume Blanchet, Université de Sherbrooke
+
+# Règlements
+
+Les règlements de la section ce trouve [ici](fr/documents/Reglements_CSEE_Statistics_20260827.pdf).
